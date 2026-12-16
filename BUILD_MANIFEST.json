@@ -1,0 +1,11 @@
+{
+  "node": "ai-kre8tive-sovereign-genesis",
+  "repo": "FacePrintPay/ai-kre8tive-sovereign-genesis",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/ai-kre8tive-sovereign-genesis_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 37,
+  "ts": "2026-12-16T12:58:17Z"
+}
